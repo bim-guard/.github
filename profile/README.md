@@ -6,6 +6,13 @@ BIM Guard bridges buildingSMART OpenBIM standards (IFC, IDS, bSDD, BCF, openCDE)
 
 ---
 
+## Team
+
+- **Malak Yaseen**
+- **Osama Ata** ([ORCID](https://orcid.org/0009-0006-2951-5712))
+
+---
+
 ## Repositories
 
 | Repository | Visibility | Purpose |
